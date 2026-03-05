@@ -1,0 +1,5 @@
+{
+  "name": "Bharat Heritage Hub",
+  "description": "A platform to explore and preserve Indian culture, heritage, and monuments through virtual tours and community discussions.",
+  "requestFramePermissions": ["geolocation"]
+}
